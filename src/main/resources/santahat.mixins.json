@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "com.santahat.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "LivingRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
