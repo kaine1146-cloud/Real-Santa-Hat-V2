@@ -64,9 +64,9 @@ public abstract class LivingRendererMixin {
             ),
             state.lightCoords,
             OverlayTexture.NO_OVERLAY,
-            null,
-            -1,
-            0
+           null,
+-1,
+null
         );
 
         pose.popPose();
